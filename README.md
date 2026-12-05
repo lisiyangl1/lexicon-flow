@@ -31,4 +31,4 @@
 
 ## 许可证
 
-本项目代码采用 MIT License，见各版本目录下的 `LICENSE`。
+本项目代码采用 MIT License；根目录 `LICENSE` 为仓库主许可证，`functional/` 与 `ios/` 目录内保留相同副本。

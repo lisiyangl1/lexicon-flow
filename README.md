@@ -1,5 +1,7 @@
 # 词流 Lexicon Flow
 
+[![在线试用](https://img.shields.io/badge/在线试用-立即开始-2f6bff?style=for-the-badge)](https://lisiyangl1.github.io/lexicon-flow/)
+
 纯前端英语词汇记忆系统：完整 CET-4/CET-6 词库、双线训练模型、无框架无后端，直接用浏览器打开即可离线使用。
 
 **在线访问：** https://lisiyangl1.github.io/lexicon-flow/
